@@ -66,10 +66,22 @@ src/
 docs/
 └── assumptions.md
 
+## 👥 Contributors
 
+- **Bonaventure Osuide** — Lead Data Scientist  
+- **Chinenye Nnabude** — Associate Data Scientist  
+- **Udodirim Nwosu** — Data Analyst  
+- **[Currently recruiting]** — Data Engineer  
 
-## Contributors
-- Bonaventure Osuide — Lead Data Scientist
-- Chinenye Nnabude — Associate Data Scientist
-- Udodirim Nwosu — Data Analyst
-- [Currently recruiting] — Data Engineer
+---
+
+## 🚧 Future Work (Planned)
+
+Potential future extensions include:
+
+- Model monitoring and drift detection  
+- Scenario and stress testing  
+- API-based inference  
+- Cloud deployment and MLOps pipelines  
+
+These will be addressed in subsequent phases.
