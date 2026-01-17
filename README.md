@@ -66,12 +66,15 @@ src/
 docs/
 └── assumptions.md
 
+```
+
 ## 👥 Contributors
 
 - **Bonaventure Osuide** — Lead Data Scientist  
 - **Chinenye Nnabude** — Associate Data Scientist  
 - **Udodirim Nwosu** — Data Analyst  
 - **[Currently recruiting]** — Data Engineer  
+
 
 ---
 
