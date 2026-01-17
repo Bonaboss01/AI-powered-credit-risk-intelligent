@@ -14,7 +14,7 @@ The goal of this project is to:
 - Build and evaluate a **baseline, explainable credit risk model**
 - Clearly document assumptions, limitations, and insights
 
-This project focuses on **quality, clarity, and delivery**, not over-engineering.
+This project focuses on **quality, clarity, and delivery**.
 
 ---
 
@@ -33,7 +33,7 @@ This project focuses on **quality, clarity, and delivery**, not over-engineering
 - Monitoring and drift detection
 - Production cloud infrastructure
 
-These may be explored in later versions.
+These will be explored in later versions.
 
 ---
 
