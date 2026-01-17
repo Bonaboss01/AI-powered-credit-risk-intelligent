@@ -71,5 +71,5 @@ docs/
 ## Contributors
 - Bonaventure Osuide — Lead Data Scientist
 - Chinenye Nnabude — Associate Data Scientist
-- [Currenty recruiting] — Data Analyst
+- Udodirim Nwosu — Data Analyst
 - [Currently recruiting] — Data Engineer
