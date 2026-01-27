@@ -72,8 +72,8 @@ docs/
 
 - **Bonaventure Osuide** — Lead Data Scientist  
 - **Chinenye Nnabude** — Associate Data Scientist  
-- **Udodirim Nwosu** —     AI Developer / Analyst  
-- **[Currently recruiting]** — Data Engineer  
+- **Udodirim Nwosu** —     AI Developer  
+- **[Currently recruiting]** — Analytics Engineer  
 
 
 ---
@@ -85,6 +85,7 @@ Potential future extensions include:
 - Model monitoring and drift detection  
 - Scenario and stress testing  
 - API-based inference  
-- Cloud deployment and MLOps pipelines  
+- Cloud deployment and MLOps pipelines
+- Integrate AI Agents into the system
 
 These will be addressed in subsequent phases.
