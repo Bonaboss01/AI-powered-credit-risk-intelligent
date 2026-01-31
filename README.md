@@ -1,37 +1,61 @@
 # Credit Risk Intelligence System
 
-A project-based initiative to build a **clean, explainable Credit Risk analytics MVP** using real-world data science workflows.  
-The project mirrors how professional data teams work — with clear roles, reproducible pipelines, and defensible modelling decisions.
+A **product-driven data science project** to build a **clean, explainable Credit Risk Analytics MVP** for organisations that issue credit and need better, defensible risk decisions.
+
+The project mirrors how professional data teams operate — with clear roles, reproducible pipelines, and **business-ready, explainable modelling decisions**.
+
+---
+
+## 🧠 Problem Statement
+
+**We are building an explainable credit risk analytics system for lenders and credit-issuing businesses to help them assess default risk, understand customer behaviour, and support better lending decisions.**
 
 ---
 
 ## 🎯 Project Goal
 
 The goal of this project is to:
-- Prepare customer and transaction data in a reproducible way
-- Explore and understand patterns related to credit risk
-- Engineer meaningful features (including RFM)
-- Build and evaluate a **baseline, explainable credit risk model**
-- Clearly document assumptions, limitations, and insights
 
-This project focuses on **quality, clarity, and delivery**.
+- Prepare customer and transaction data in a **reproducible, auditable** manner  
+- Explore and understand behavioural patterns related to credit risk  
+- Engineer meaningful features (including **RFM-based behavioural indicators**)  
+- Build and evaluate a **baseline, explainable credit risk model**  
+- Clearly document **assumptions, limitations, and decision-relevant insights**
+
+This project prioritises **quality, clarity, and decision usefulness** over complexity.
+
+---
+
+## 👤 Target Users
+
+This system is designed for:
+
+- Small to mid-sized lenders  
+- Fintechs and micro-lending platforms  
+- Credit analysts and risk teams  
+- Organisations seeking **transparent, explainable** credit risk insights  
+
+**Not intended for (Phase 1):**
+- Fully automated loan approval systems  
+- High-frequency real-time credit scoring  
+- Large-scale enterprise production environments  
 
 ---
 
 ## 📦 Scope (Phase 1 – MVP)
 
-**In scope:**
-- Data ingestion, cleaning, and validation
-- Exploratory data analysis (EDA)
-- Feature engineering & RFM analysis
-- Baseline credit risk modelling and evaluation
-- Clear documentation and storytelling
+### ✅ In scope:
+- Data ingestion, cleaning, and validation  
+- Exploratory data analysis (EDA)  
+- Feature engineering & RFM analysis  
+- Baseline credit risk modelling and evaluation  
+- Clear documentation and analytical storytelling  
 
-**Out of scope (Phase 1):**
-- APIs and deployment
-- Advanced MLOps pipelines
-- Monitoring and drift detection
-- Production cloud infrastructure
+### ❌ Out of scope (Phase 1):
+- APIs and deployment  
+- Advanced MLOps pipelines  
+- Monitoring and drift detection  
+- Production cloud infrastructure  
 
 These will be explored in later versions.
 
@@ -65,26 +89,3 @@ src/
 
 docs/
 └── assumptions.md
-
-```
-
-## 👥 Contributors
-
-- **Bonaventure Osuide** — Lead Data Scientist  
-- **Chinenye Nnabude** — Associate Data Scientist  
-- **Udodirim Nwosu** —     AI Developer  
-
-
----
-
-## 🚧 Future Work (Planned)
-
-Potential future extensions include:
-
-- Model monitoring and drift detection  
-- Scenario and stress testing  
-- API-based inference  
-- Cloud deployment and MLOps pipelines
-- Integrate AI Agents into the system
-
-These will be addressed in subsequent phases.
