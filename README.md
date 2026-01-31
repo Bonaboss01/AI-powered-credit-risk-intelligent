@@ -73,7 +73,6 @@ docs/
 - **Bonaventure Osuide** — Lead Data Scientist  
 - **Chinenye Nnabude** — Associate Data Scientist  
 - **Udodirim Nwosu** —     AI Developer  
-- **[Currently recruiting]** — Analytics Engineer  
 
 
 ---
