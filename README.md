@@ -1,8 +1,10 @@
-# Credit Risk Intelligence System
+# SunnyX AI Credit Risk Intelligence System
 
 A **product-driven data science project** to build a **clean, explainable Credit Risk Analytics MVP** for organisations that issue credit and need better, defensible risk decisions.
 
 The project mirrors how professional data teams operate — with clear roles, reproducible pipelines, and **business-ready, explainable modelling decisions**.
+
+SunnyX AI Credit Risk Intelligence System is an AI-powered decision intelligence platform that predicts borrower risk, supports credit approval decisions, explains model outputs, and enables interactive risk analysis through machine learning and Generative AI.
 
 ---
 
